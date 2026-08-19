@@ -1,0 +1,9 @@
+# Glosarium Modul 1
+
+* **Business continuity plan (BCP)**: Dokumen yang menguraikan prosedur untuk mempertahankan operasi bisnis selama dan setelah terjadinya gangguan signifikan. Tujuannya adalah memastikan bisnis tetap bisa berjalan meskipun ada insiden.
+* **Confidential data (Data rahasia)**: Data yang sangat penting untuk kelangsungan operasi bisnis organisasi dan biasanya memiliki batasan ketat mengenai siapa saja yang boleh mengaksesnya. Akses sering kali mengharuskan penandatanganan NDA (*Non-Disclosure Agreement*).
+* **Disaster recovery plan (Rencana pemulihan bencana)**: Rencana yang memungkinkan tim keamanan organisasi menguraikan langkah-langkah yang diperlukan untuk meminimalkan dampak dari sebuah insiden keamanan dan membantu menyelesaikan ancaman tersebut.
+* **Private data (Data privat)**: Informasi yang harus dijaga dari jangkauan publik. Jika seseorang mendapatkan akses tidak sah ke data ini, hal tersebut berpotensi menimbulkan risiko serius bagi organisasi.
+* **Public data (Data publik)**: Data yang sudah dapat diakses oleh publik dan menimbulkan risiko yang sangat minim bagi organisasi jika dilihat atau dibagikan oleh orang lain. Meskipun terbuka, data ini tetap memerlukan langkah keamanan dasar.
+* **Security mindset (Pola pikir keamanan)**: Kemampuan untuk mengevaluasi risiko serta terus-menerus mencari dan mengidentifikasi potensi atau pelanggaran aktual pada sistem, aplikasi, maupun data.
+* **Sensitive data (Data sensitif)**: Jenis data yang harus dilindungi dari siapa pun yang tidak memiliki akses resmi. Kategori ini mencakup *PII (Personally Identifiable Information)*, *SPII (Sensitive PII)*, dan *PHI (Protected Health Information)*.
