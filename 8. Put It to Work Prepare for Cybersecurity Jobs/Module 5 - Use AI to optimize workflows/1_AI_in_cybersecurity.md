@@ -186,3 +186,51 @@ Contoh prompt untuk memprioritaskan *alert*:
 AI akan menghasilkan daftar prioritas beserta penjelasan mengapa setiap *alert* diprioritaskan demikian. AI juga dapat memberikan pertimbangan tambahan, misalnya: *SYN flood* bisa jadi taktik pengalihan (*diversion*), sehingga kita perlu memeriksa korelasi antar *alert*.
 
 AI juga mengingatkan pentingnya **incident response plan** — dokumen yang menguraikan prosedur di setiap langkah respons insiden. Memeriksa rencana ini harus selalu didahulukan, tetapi mungkin tidak mencakup setiap skenario. Jika terjadi insiden yang tidak ada dalam rencana, gunakan AI untuk mengidentifikasi respons yang sesuai. Jika ada jenis *alert* atau kerentanan yang hilang dari rencana Anda, AI dapat membantu mendokumentasikan tindakan yang sesuai.
+
+
+# Catatan: Persiapan Wawancara Teknis (Technical Interview)
+
+## Apa itu Wawancara Teknis?
+Setelah Anda melamar pekerjaan di bidang keamanan siber dan mendapat respons positif dari rekruter, Anda mungkin akan diundang untuk mengikuti beberapa tahap wawancara: wawancara pengantar (*introductory interview*), wawancara kedua dengan *hiring manager*, dan wawancara panel. Selain itu, Anda juga mungkin diminta untuk mengikuti **wawancara teknis** (*technical interview*).
+
+Perbedaan utama antara wawancara teknis dan jenis wawancara lainnya adalah fokusnya pada **pengetahuan yang dibutuhkan tentang alat-alat spesifik**. Dalam wawancara ini, pewawancara ingin memastikan bahwa Anda benar-benar memahami konsep dan alat yang akan digunakan dalam pekerjaan sehari-hari.
+
+## Python dalam Wawancara Teknis
+Python adalah bahasa pemrograman yang menjadi alat penting dalam keamanan siber, dan Anda kemungkinan akan ditanya tentangnya selama wawancara teknis. Penting untuk menyebutkan pengetahuan dasar Anda tentang Python. 
+
+Beberapa hal yang perlu diingat tentang Python:
+* Python populer karena kemudahannya digunakan (*ease of use*) serta pustaka (*libraries*) dan integrasinya yang luas.
+* Python dapat diterapkan pada berbagai tugas keamanan yang membutuhkan otomatisasi, seperti menganalisis log, mengelola kontrol akses, atau memantau lalu lintas jaringan.
+
+Selama wawancara, Anda mungkin diminta untuk menulis **pseudo code** di papan tulis (*whiteboard*). Kemampuan untuk menggunakan terminologi Python dengan percaya diri selama wawancara dapat membantu Anda menonjol sebagai kandidat potensial. Hal ini akan memberi tahu pewawancara bahwa Anda memiliki pemahaman yang solid tentang apa itu Python dan untuk apa Python dapat digunakan.
+
+## Konsep Keamanan Umum yang Perlu Dikuasai
+Selama wawancara teknis, Anda mungkin diharapkan untuk menunjukkan pengetahuan dasar tentang berbagai konsep keamanan umum. Berikut adalah beberapa area yang perlu Anda persiapkan:
+
+### Security Frameworks (Kerangka Kerja Keamanan)
+Anda perlu menunjukkan keakraban dengan *security frameworks*, yaitu pedoman yang digunakan untuk membangun rencana guna membantu mengurangi risiko dan ancaman terhadap data serta privasi. Ketika membahas *security frameworks*, akan sangat membantu jika Anda menyebutkan pengetahuan Anda tentang framework NIST tertentu, seperti **Cybersecurity Framework (CSF)**.
+
+### Network Security (Keamanan Jaringan)
+Konsep teknis lain yang perlu Anda diskusikan adalah *network security*. Ingat kembali bahwa *network security* adalah praktik menjaga infrastruktur jaringan organisasi tetap aman dari akses yang tidak sah. 
+
+Meninjau kembali berbagai konsep teknis yang telah Anda pelajari sepanjang program ini adalah cara yang baik untuk mempersiapkan wawancara teknis. Hal ini akan mengasah keterampilan Anda dan membantu Anda meninggalkan kesan yang baik pada pewawancara.
+
+## Tips Menjawab Pertanyaan Teknis
+Salah satu tips yang sangat berguna adalah **menuliskan seluruh pertanyaan di kertas sebelum menjawab**. Seringkali, pertanyaan wawancara teknis memiliki beberapa bagian yang harus dicakup. Orang terkadang terburu-buru memberikan jawaban dan menunjukkan pengetahuan mereka, tetapi tidak sepenuhnya mencakup semua yang ditanyakan. 
+
+Menuliskan pertanyaan dapat membantu Anda:
+* Memastikan bahwa Anda memahami pertanyaan dengan benar
+* Memberikan respons yang terstruktur
+* Mencakup semua bagian dari pertanyaan yang diajukan
+
+## Contoh Pertanyaan Wawancara Teknis
+Setiap wawancara teknis akan berbeda, tergantung pada perusahaan dan pewawancaranya. Namun, berikut adalah beberapa kemungkinan pertanyaan wawancara teknis yang dapat membantu Anda mempersiapkan diri:
+
+### 1. Apa itu model TCP/IP?
+**Model TCP/IP** adalah kerangka kerja yang digunakan untuk memvisualisasikan bagaimana data diorganisasikan dan ditransmisikan melalui jaringan. Model ini membantu profesional keamanan memahami alur data dari satu titik ke titik lain dalam jaringan.
+
+### 2. Apa itu model OSI?
+**Model OSI** adalah singkatan dari *Open Systems Interconnection* model. Ini adalah konsep terstandarisasi yang menggambarkan **tujuh lapisan** (*seven layers*) yang digunakan komputer untuk berkomunikasi dan mengirim data melalui jaringan. Memahami model OSI penting karena membantu Anda mengidentifikasi di lapisan mana suatu ancaman atau kerentanan mungkin terjadi.
+
+### 3. Apa itu alat SIEM dan untuk apa alat tersebut digunakan?
+**SIEM** adalah singkatan dari *Security Information and Event Management*. Alat SIEM digunakan oleh profesional keamanan untuk mengidentifikasi dan menganalisis ancaman, risiko, dan kerentanan keamanan. SIEM mengumpulkan dan menganalisis data log dari berbagai sumber untuk memantau aktivitas kritis dalam organisasi dan mendeteksi insiden keamanan secara real-time.
