@@ -1,0 +1,4 @@
+# Glosarium Modul 3
+
+* **Stakeholder (Pemangku Kepentingan)**: Individu atau kelompok yang memiliki kepentingan (*interest*) dalam setiap keputusan atau aktivitas suatu organisasi. Dalam konteks keamanan siber, mereka adalah pihak-pihak (seperti manajer operasi, CISO, atau CEO) yang perlu diinformasikan mengenai ancaman, risiko, dan insiden agar dapat membuat keputusan bisnis atau teknis yang tepat.
+* **Visual dashboard (Dasbor Visual)**: Sebuah metode atau alat untuk menampilkan berbagai jenis data dan metrik secara cepat di satu tempat. Dasbor visual (yang dapat berisi grafik, bagan, atau tabel) sangat berguna untuk menceritakan "kisah keamanan" (*security story*) kepada *stakeholders*, sehingga data yang kompleks dapat dipahami dengan mudah dan membantu mereka mengambil tindakan yang diperlukan.
