@@ -2,6 +2,8 @@
 
 Repository ini dibuat untuk mendokumentasikan rangkuman materi yang diselesaikan selama mengikuti program **CREATech Future Talents - Track Cyber Security**. Program ini merupakan Pelatihan Teknologi Masa Depan untuk Peningkatan Kapasitas Talenta Digital Ekonomi Kreatif yang diselenggarakan oleh **GCC X EKRAF** melalui platform **Coursera**.
 
+![Cybersecurity Certificate](./coursera-cybersecurity.png)
+
 ## Tentang Program
 Program ini dirancang khusus untuk memberikan pelatihan tingkat profesional guna membekali peserta dengan keterampilan siap kerja di bidang keamanan siber melalui kurikulum **Google Cybersecurity Professional Certificate**.
 
