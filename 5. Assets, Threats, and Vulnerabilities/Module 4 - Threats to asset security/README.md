@@ -258,3 +258,7 @@ Mempelajari cara bekerja dengan *data flow diagrams* (diagram aliran data) dan *
 * **Watering hole attack**: Jenis serangan di mana *threat actor* mengompromikan dan menyusupkan *malware* ke situs web sah yang diketahui sering dikunjungi oleh kelompok target tertentu.
 * **Whaling**: Kategori serangan *spear phishing* yang secara spesifik ditujukan pada "ikan besar" (*big fish*), yaitu eksekutif tingkat tinggi atau pembuat keputusan dalam sebuah organisasi.
 * **Web-based exploits**: Kode atau perilaku berbahaya yang digunakan oleh penyerang untuk memanfaatkan kelemahan pengkodean (*coding flaws*) dalam aplikasi web.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Vulnerabilities%20in%20systems/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 6 - Module 1 ➡️](../../6.%20Sound%20the%20Alarm%20Detection%20and%20Response/Module%201%20-%20Introduction%20to%20detection%20and%20incident%20response/README.md)

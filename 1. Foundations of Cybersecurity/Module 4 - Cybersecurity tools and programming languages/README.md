@@ -63,3 +63,7 @@ Pemrograman adalah proses membuat serangkaian instruksi khusus agar komputer men
 *   **Protecting and preserving evidence:** Proses penanganan bukti digital yang rapuh dan mudah menguap (*volatile*) secara tepat dan benar.
 *   **Security information and event management (SIEM):** Aplikasi yang mengumpulkan dan menganalisis data log untuk memantau aktivitas penting dalam suatu organisasi.
 *   **SQL (Structured Query Language):** Bahasa kueri yang digunakan untuk membuat, berinteraksi, dan meminta informasi dari basis data (*database*).
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Protect%20against%20threats%2C%20risks%2C%20and%20vulnerabilities/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 2 - Module 1 ➡️](../../2.%20Play%20It%20Safe%20-%20Manage%20Security%20Risks/Module%201%20-%20Security%20Domain/README.md)

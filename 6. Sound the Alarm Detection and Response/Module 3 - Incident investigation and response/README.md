@@ -350,3 +350,7 @@ Meskipun demikian, **menyalahkan seseorang** atas tindakan yang mereka lakukan a
 * **Threat intelligence**: Informasi ancaman berbasis bukti yang memberikan konteks tentang ancaman yang sudah ada atau baru muncul, sering kali bersumber dari laporan industri, imbauan pemerintah, atau *threat data feeds*.
 * **Triage**: Proses memprioritaskan insiden berdasarkan tingkat kepentingan atau urgensinya, sehingga masalah yang paling kritis dapat ditangani terlebih dahulu.
 * **VirusTotal**: Layanan yang memungkinkan siapa saja menganalisis file, domain, URL, dan alamat IP yang mencurigakan untuk mendeteksi konten berbahaya, dengan dukungan data dari komunitas keamanan global.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20Network%20monitoring%20and%20analysis/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Network%20traffic%20and%20logs%20using%20IDS%20and%20SIEM%20tools/README.md)

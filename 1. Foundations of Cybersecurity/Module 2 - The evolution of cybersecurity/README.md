@@ -93,3 +93,7 @@ Domain ini berfokus pada penerapan praktik pengodean aman (*secure coding practi
 *   **Virus:** Merujuk pada "*computer virus*".
 *   **Vishing:** Eksploitasi komunikasi suara elektronik untuk memperoleh informasi sensitif atau menyamar sebagai sumber yang dikenal.
 *   **Watering hole attack:** Jenis serangan di mana pelaku ancaman membobol atau mengompromikan situs web yang sering dikunjungi oleh kelompok pengguna tertentu.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20World%20of%20cybersecurity/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Protect%20against%20threats%2C%20risks%2C%20and%20vulnerabilities/README.md)

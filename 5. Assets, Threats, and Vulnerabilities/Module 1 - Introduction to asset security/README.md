@@ -281,3 +281,7 @@ Praktik keamanan yang baik lebih dari sekadar menghindari denda dan serangan. In
 * **Standards (Standar)**: Titik referensi atau pedoman teknis yang menginformasikan bagaimana sebuah kebijakan (*policy*) harus ditetapkan dan dijalankan.
 * **Threat (Ancaman)**: Keadaan atau peristiwa apa pun yang dapat memberikan dampak negatif pada aset.
 * **Vulnerability (Kerentanan)**: Sebuah kelemahan (*weakness*) pada sistem atau aset yang dapat dieksploitasi oleh sebuah ancaman (*threat*).
+
+---
+
+[⬅️ Sebelumnya: Course 4 - Module 4](../../4.%20Tools%20of%20the%20Trade%20Linux%20and%20SQL/Module%204%20-%20Databases%20and%20SQL/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Protect%20organizational%20assets/README.md)

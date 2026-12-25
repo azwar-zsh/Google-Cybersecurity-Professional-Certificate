@@ -90,3 +90,7 @@ Daftar kontak tidak ada gunanya jika mereka tidak bersedia membantu Anda di masa
 
 ## Kesimpulan
 *Networking* adalah tentang membangun hubungan jangka panjang yang didasari oleh kepercayaan dan rasa saling menghargai. Hubungan yang Anda bangun hari ini dapat berkembang menjadi mentorship, kolaborasi masa depan, dan sumber peluang berkelanjutan sepanjang karir Anda di dunia keamanan siber maupun industri lainnya.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20Plan%20Your%20Job%20Search%20with%20AI/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Prepare%20and%20Practice%20for%20Interviews%20with%20AI/README.md)

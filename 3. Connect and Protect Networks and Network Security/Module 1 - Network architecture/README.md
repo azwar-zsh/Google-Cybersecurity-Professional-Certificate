@@ -269,3 +269,7 @@ Selain alamat IP, komunikasi jaringan memanfaatkan alamat fisik yang disebut **M
 *   **Transmission Control Protocol (TCP):** Protokol komunikasi internet yang memungkinkan dua perangkat untuk membangun koneksi dan mengalirkan (*stream*) data.
 *   **User Datagram Protocol (UDP):** Protokol tanpa koneksi (*connectionless*) yang tidak membangun koneksi antarperangkat sebelum melakukan transmisi.
 *   **Wide Area Network (WAN):** Jaringan yang mencakup wilayah geografis yang luas seperti kota, negara bagian, atau negara.
+
+---
+
+[⬅️ Sebelumnya: Course 2 - Module 4](../../2.%20Play%20It%20Safe%20-%20Manage%20Security%20Risks/Module%204%20-%20Use%20playbooks%20to%20respond%20to%20incidents/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Network%20operations/README.md)

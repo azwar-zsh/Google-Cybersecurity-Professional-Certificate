@@ -493,3 +493,7 @@ def remaining_login_attempts(maximum_attempts, total_attempts):
 * **Return statement (Pernyataan return)**: Pernyataan Python yang dieksekusi di dalam fungsi dan mengirimkan informasi kembali ke pemanggil fungsi. Ditandai dengan kata kunci `return`.
 * **Style guide (Panduan gaya)**: Manual yang menginformasikan penulisan, pemformatan, dan desain dokumen atau kode. Tujuannya adalah menciptakan konsistensi agar mudah dipahami oleh orang lain.
 * **User-defined function (Fungsi buatan pengguna)**: Fungsi yang dirancang sendiri oleh programmer untuk memenuhi kebutuhan spesifik mereka, menggunakan kata kunci `def`.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Introduction%20to%20Python/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Work%20with%20strings%20and%20lists/README.md)

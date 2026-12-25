@@ -276,3 +276,7 @@ AI dapat menjadi asisten yang sangat membantu dalam merumuskan email-elek pentin
 
 * **Untuk Email *Follow-up***:
   Jika Anda bingung harus menulis apa setelah 1-2 minggu tanpa kabar, minta AI membuat draf email pengingat yang sopan dan tidak terkesan mendesak.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Manage%20Your%20Job%20Applications%20with%20AI/README.md) | [🏠 Daftar Course](../../README.md)

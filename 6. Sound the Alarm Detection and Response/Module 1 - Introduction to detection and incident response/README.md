@@ -235,3 +235,7 @@ Dengan menggabungkan kemampuan pelaporan dari SIEM dan otomatisasi dari SOAR, an
 * **Security orchestration, automation, and response (SOAR)**: Kumpulan aplikasi, alat, dan alur kerja (*workflows*) yang memanfaatkan otomatisasi untuk merespons peristiwa keamanan dan mengelola kasus insiden secara efisien.
 * **True negative**: Kondisi di mana sistem dengan benar tidak membunyikan peringatan karena memang tidak ada aktivitas berbahaya atau ancaman yang terjadi di jaringan.
 * **True positive**: Peringatan (*alert*) yang dengan tepat dan benar mendeteksi adanya serangan atau ancaman yang sesungguhnya.
+
+---
+
+[⬅️ Sebelumnya: Course 5 - Module 4](../../5.%20Assets%2C%20Threats%2C%20and%20Vulnerabilities/Module%204%20-%20Threats%20to%20asset%20security/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Network%20monitoring%20and%20analysis/README.md)

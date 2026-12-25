@@ -448,3 +448,7 @@ Pola lengkapnya: `"\w+:\s\d+"`.
 * **String concatenation**: Proses menggabungkan dua *string* atau lebih menjadi satu *string* utuh (biasanya menggunakan operator penambahan `+`).
 * **String data**: Tipe data yang terdiri dari urutan karakter yang berurutan. Karakter ini bisa berupa huruf, angka, simbol, maupun spasi, dan harus selalu diapit oleh tanda kutip (tunggal atau ganda).
 * **Substring**: Urutan karakter yang kontinu atau berkesinambungan yang berada di dalam sebuah *string* yang lebih besar (misalnya, `"llo"` adalah *substring* dari `"hello"`).
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20Write%20effective%20Python%20code/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Python%20in%20practice/README.md)

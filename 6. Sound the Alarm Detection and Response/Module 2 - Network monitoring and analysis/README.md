@@ -278,3 +278,7 @@ Sisa output berisi detail koneksi TCP termasuk *flags* dan *sequence number*. In
 * **Sudo**: Perintah di lingkungan Linux/Unix yang memberikan izin tingkat tinggi (*elevated permissions*) secara sementara kepada pengguna tertentu untuk menjalankan tugas administratif tanpa harus masuk sebagai *root*.
 * **tcpdump**: Alat penganalisis protokol jaringan berbasis baris perintah (*command-line*) yang sangat kuat untuk menangkap dan memfilter komunikasi jaringan.
 * **Wireshark**: Alat penganalisis protokol jaringan *open-source* populer yang memiliki antarmuka pengguna grafis (GUI) untuk analisis dan visualisasi paket secara mendalam.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Introduction%20to%20detection%20and%20incident%20response/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Incident%20investigation%20and%20response/README.md)

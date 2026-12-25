@@ -248,3 +248,7 @@ Beberapa organisasi membangun solusi internal (*in-house*) yang disesuaikan deng
 * **Single Sign-On (SSO)**: Teknologi autentikasi yang menggabungkan beberapa *login* dari berbagai aplikasi atau layanan menjadi satu kali proses *login* utama untuk meningkatkan kenyamanan dan keamanan.
 * **Symmetric encryption**: Enkripsi simetris; penggunaan satu *secret key* (kunci rahasia) yang sama untuk proses enkripsi dan dekripsi data.
 * **User provisioning**: Proses pembuatan, pemeliharaan, dan pengelolaan identitas digital serta hak akses pengguna dalam sebuah sistem.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Introduction%20to%20asset%20security/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Vulnerabilities%20in%20systems/README.md)

@@ -240,3 +240,7 @@ Masalahnya adalah ketika Python menemukan pernyataan `return` pertama, ia langsu
 * **Parsing**: Proses mengubah data mentah menjadi format yang lebih terstruktur dan mudah dibaca agar lebih mudah dianalisis (misalnya, mengubah string dari file log menjadi sebuah list).
 * **Syntax error (Kesalahan sintaks)**: Kesalahan yang terjadi akibat penggunaan aturan atau struktur bahasa pemrograman yang tidak valid, seperti lupa menambahkan titik dua (`:`) atau tanda kutip.
 * **Variable (Variabel)**: Wadah atau lokasi penyimpanan bernama di dalam memori yang digunakan untuk menyimpan data.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Work%20with%20strings%20and%20lists/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 8 - Module 1 ➡️](../../8.%20Put%20It%20to%20Work%20Prepare%20for%20Cybersecurity%20Jobs/Module%201%20-%20Protect%20data%20and%20communicate%20incidents/README.md)

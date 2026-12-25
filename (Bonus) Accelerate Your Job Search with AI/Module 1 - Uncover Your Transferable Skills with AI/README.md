@@ -64,4 +64,6 @@ Ketika Anda mengklik salah satu peran (misalnya, Analis Keuangan), alat ini akan
 
 Sebagai langkah praktis selanjutnya, Anda dapat menggunakan fitur pencarian kerja untuk menemukan lowongan di daerah Anda, atau memanfaatkan fitur **"Jump to Gemini"**. Fitur ini menyediakan *prompt* (instruksi) siap pakai yang terintegrasi dengan Gemini (asisten AI dari Google) untuk membantu Anda menyusun surat lamaran, memperbarui *resume*, atau menemukan lebih banyak jalur karir secara lebih mendalam dan interaktif.
 
+---
 
+[⬅️ Sebelumnya: Course 8 - Module 5](../../8.%20Put%20It%20to%20Work%20Prepare%20for%20Cybersecurity%20Jobs/Module%205%20-%20Use%20AI%20to%20optimize%20workflows/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Plan%20Your%20Job%20Search%20with%20AI/README.md)

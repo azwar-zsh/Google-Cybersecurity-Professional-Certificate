@@ -171,3 +171,7 @@ Sebagai analis tingkat pemula (*entry-level*), Anda mungkin tidak terlibat langs
 *   **Shared responsibility (Tanggung jawab bersama):** Gagasan bahwa *semua* individu di dalam organisasi mengambil peran aktif dalam menurunkan risiko dan menjaga keamanan fisik maupun virtual.
 *   **Social engineering (Rekayasa sosial):** Teknik manipulasi yang mengeksploitasi kesalahan manusia untuk mendapatkan informasi pribadi, akses, atau barang berharga.
 *   **Vulnerability (Kerentanan):** Sebuah kelemahan yang dapat dieksploitasi atau dimanfaatkan oleh suatu ancaman.
+
+---
+
+[⬅️ Sebelumnya: Course 1 - Module 4](../../1.%20Foundations%20of%20Cybersecurity/Module%204%20-%20Cybersecurity%20tools%20and%20programming%20languages/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Security%20Frameworks%20and%20Control/README.md)

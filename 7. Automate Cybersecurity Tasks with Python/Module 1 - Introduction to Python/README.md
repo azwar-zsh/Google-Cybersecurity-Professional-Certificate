@@ -418,3 +418,7 @@ print("Pengguna telah mencapai jumlah maksimum perangkat yang terhubung.")
 * **Tuple data**: Struktur data yang mirip dengan list, namun elemennya **tidak dapat diubah** (*immutable*) setelah dibuat. Ditulis di dalam tanda kurung `()`.
 * **Type error**: Kesalahan yang terjadi akibat menggunakan tipe data yang salah atau tidak kompatibel, misalnya mencoba menjumlahkan string dengan integer.
 * **Variable (Variabel)**: Wadah atau lokasi penyimpanan bernama di dalam memori komputer yang digunakan untuk menyimpan data.
+
+---
+
+[⬅️ Sebelumnya: Course 6 - Module 4](../../6.%20Sound%20the%20Alarm%20Detection%20and%20Response/Module%204%20-%20Network%20traffic%20and%20logs%20using%20IDS%20and%20SIEM%20tools/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Write%20effective%20Python%20code/README.md)

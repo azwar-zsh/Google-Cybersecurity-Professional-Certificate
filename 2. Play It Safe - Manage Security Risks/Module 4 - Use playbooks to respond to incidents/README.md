@@ -112,3 +112,7 @@ Buku pedoman (*playbooks*) digunakan oleh tim keamanan siber saat terjadi inside
 
 *   **Incident response:** Upaya cepat suatu organisasi untuk mengidentifikasi serangan, menahan kerusakan, dan memulihkan/memperbaiki dampak dari pelanggaran keamanan.
 *   **Playbook:** Buku panduan atau manual yang memberikan perincian mengenai tindakan operasional apa pun.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Introductin%20to%20Cybersecurity%20Tools/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 3 - Module 1 ➡️](../../3.%20Connect%20and%20Protect%20Networks%20and%20Network%20Security/Module%201%20-%20Network%20architecture/README.md)

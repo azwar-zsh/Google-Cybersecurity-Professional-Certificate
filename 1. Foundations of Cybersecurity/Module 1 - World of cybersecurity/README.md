@@ -98,3 +98,7 @@ Profesional keamanan melindungi berbagai aset fisik dan digital organisasi maupu
 *   **Threat:** Keadaan atau peristiwa apa pun yang dapat berdampak negatif pada aset.
 *   **Threat actor:** Setiap orang atau kelompok yang menghadirkan risiko keamanan.
 *   **Transferable skills:** Keterampilan dari bidang lain yang dapat diterapkan pada karier yang berbeda.
+
+---
+
+[🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20The%20evolution%20of%20cybersecurity/README.md)

@@ -224,3 +224,7 @@ metadata.event_type = "USER_LOGIN" AND security_result.action = "BLOCK"
 * **Wildcard**: Karakter khusus (seperti tanda bintang `*`) yang digunakan dalam pencarian atau kueri yang dapat mewakili atau diganti dengan karakter lain apa pun untuk memperluas hasil pencarian.
 * **YARA-L**: Bahasa komputer atau bahasa aturan yang digunakan (khususnya di platform SIEM seperti Google Chronicle) untuk membuat aturan deteksi dan mencari pola melalui data log yang telah diserap (*ingested*).
 * **Zero-day**: Eksploitasi atau serangan yang menargetkan kerentanan perangkat lunak yang sebelumnya tidak diketahui oleh pengembang maupun publik, sehingga belum memiliki tambalan (*patch*) resmi.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Incident%20investigation%20and%20response/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 7 - Module 1 ➡️](../../7.%20Automate%20Cybersecurity%20Tasks%20with%20Python/Module%201%20-%20Introduction%20to%20Python/README.md)

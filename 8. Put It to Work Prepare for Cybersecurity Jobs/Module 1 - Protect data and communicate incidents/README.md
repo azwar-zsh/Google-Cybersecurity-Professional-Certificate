@@ -81,3 +81,7 @@ Langkah-langkah dalam membuat dan menerapkan DRP biasanya meliputi:
 * **Public data (Data publik)**: Data yang sudah dapat diakses oleh publik dan menimbulkan risiko yang sangat minim bagi organisasi jika dilihat atau dibagikan oleh orang lain. Meskipun terbuka, data ini tetap memerlukan langkah keamanan dasar.
 * **Security mindset (Pola pikir keamanan)**: Kemampuan untuk mengevaluasi risiko serta terus-menerus mencari dan mengidentifikasi potensi atau pelanggaran aktual pada sistem, aplikasi, maupun data.
 * **Sensitive data (Data sensitif)**: Jenis data yang harus dilindungi dari siapa pun yang tidak memiliki akses resmi. Kategori ini mencakup *PII (Personally Identifiable Information)*, *SPII (Sensitive PII)*, dan *PHI (Protected Health Information)*.
+
+---
+
+[⬅️ Sebelumnya: Course 7 - Module 4](../../7.%20Automate%20Cybersecurity%20Tasks%20with%20Python/Module%204%20-%20Python%20in%20practice/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20Escalate%20incidents/README.md)

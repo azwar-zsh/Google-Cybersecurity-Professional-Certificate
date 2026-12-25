@@ -174,3 +174,7 @@ Dasbor ini memberikan informasi tentang perilaku akses pengguna di seluruh organ
 *   **SIEM tools (Alat SIEM):** Platform perangkat lunak yang mengumpulkan, menganalisis, dan mengorelasikan data keamanan dari berbagai sumber di seluruh infrastruktur TI. Alat ini membantu mengidentifikasi dan merespons ancaman keamanan secara *real-time*, menyelidiki insiden keamanan, serta memastikan kepatuhan terhadap peraturan keamanan.
 *   **Splunk Cloud:** Alat SIEM berjenis *cloud-hosted* yang digunakan untuk mengumpulkan, mencari, dan memantau data log.
 *   **Splunk Enterprise:** Alat SIEM berjenis *self-hosted* yang digunakan untuk menyimpan, menganalisis, dan mencari data log organisasi guna memberikan informasi keamanan dan peringatan (*alerts*) secara *real-time*.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20Security%20Frameworks%20and%20Control/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Use%20playbooks%20to%20respond%20to%20incidents/README.md)

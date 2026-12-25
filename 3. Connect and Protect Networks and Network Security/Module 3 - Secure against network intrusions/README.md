@@ -149,3 +149,7 @@ Aktor jahat dapat menyisipkan diri mereka di tengah-tengah koneksi resmi antara 
 * **Replay attack**: Serangan jaringan yang dilakukan ketika aktor jahat mencegat paket data yang sedang dalam perjalanan (*in transit*), lalu menunda atau mengulang pengiriman paket tersebut di waktu lain.
 * **Smurf attack**: Serangan jaringan yang dilakukan ketika penyerang mengendus (*sniff*) alamat IP pengguna resmi, lalu membanjirinya dengan paket ICMP.
 * **Synchronize (SYN) flood attack**: Jenis serangan DoS yang mensimulasikan koneksi TCP/IP dan membanjiri server dengan paket SYN.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20Network%20operations/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Security%20hardening/README.md)

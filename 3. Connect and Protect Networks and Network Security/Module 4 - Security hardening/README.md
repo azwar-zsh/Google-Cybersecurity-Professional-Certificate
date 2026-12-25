@@ -298,3 +298,7 @@ Ada berbagai teknik dan alat yang dapat digunakan untuk mengamankan infrastruktu
 * **Security hardening**: Proses memperkuat sistem untuk mengurangi *vulnerabilities* (kerentanan) dan *attack surface* (permukaan serangan) miliknya.
 * **Security information and event management (SIEM)**: Aplikasi yang mengumpulkan dan menganalisis data log untuk memantau aktivitas-aktivitas penting (*critical activities*) dalam sebuah organisasi.
 * **World-writable file**: Sebuah file yang dapat diubah (*altered*) oleh siapa saja di seluruh dunia.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Secure%20against%20network%20intrusions/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 4 - Module 1 ➡️](../../4.%20Tools%20of%20the%20Trade%20Linux%20and%20SQL/Module%201%20-%20Introduction%20to%20operating%20systems/README.md)

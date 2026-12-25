@@ -460,3 +460,7 @@ Perintah ini sangat berguna sebagai pengingat cepat, atau ketika Anda mendengar 
 * **Root user (atau superuser)**: Pengguna dengan hak istimewa tinggi (*elevated privileges*) untuk memodifikasi sistem.
 * **Standard input**: Informasi yang diterima oleh OS melalui *command line*.
 * **Standard output**: Informasi yang dikembalikan oleh OS melalui *shell*.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20The%20Linux%20operating%20system/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Databases%20and%20SQL/README.md)

@@ -479,3 +479,7 @@ Tujuan dari semua persyaratan ini adalah untuk menciptakan lebih banyak kemungki
 * **Vulnerability management**: Proses berkelanjutan untuk menemukan dan menambal (*patching*) kerentanan.
 * **Vulnerability scanner**: Perangkat lunak yang secara otomatis membandingkan kerentanan dan eksposur umum yang telah diketahui dengan teknologi yang terdapat di jaringan.
 * **Zero-day**: Eksploitasi yang sebelumnya tidak diketahui, sehingga pengembang memiliki "nol hari" untuk memperbaikinya sebelum serangan terjadi.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20Protect%20organizational%20assets/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Threats%20to%20asset%20security/README.md)

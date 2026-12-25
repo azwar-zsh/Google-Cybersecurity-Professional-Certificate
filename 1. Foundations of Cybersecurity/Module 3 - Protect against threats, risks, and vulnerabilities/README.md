@@ -73,3 +73,7 @@ Etika keamanan adalah pedoman untuk membuat keputusan yang tepat dan bertanggung
 *   **Security frameworks:** Pedoman yang digunakan untuk menyusun rencana guna membantu mengurangi risiko dan ancaman terhadap data dan privasi.
 *   **Security governance:** Praktik yang membantu mendukung, menetapkan, dan mengarahkan upaya keamanan suatu organisasi.
 *   **Sensitive personally identifiable information (SPII):** Jenis PII tertentu yang berada di bawah pedoman penanganan yang lebih ketat.
+
+---
+
+[⬅️ Sebelumnya: Module 2](../Module%202%20-%20The%20evolution%20of%20cybersecurity/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 4 ➡️](../Module%204%20-%20Cybersecurity%20tools%20and%20programming%20languages/README.md)

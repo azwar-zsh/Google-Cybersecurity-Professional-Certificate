@@ -114,3 +114,7 @@ Anda dapat menggunakan asisten AI seperti Gemini untuk merumuskan strategi. Coba
 Jika Anda butuh inspirasi, lihatlah profil profesional dari orang-orang yang memiliki peran serupa dengan yang Anda inginkan. Melihat bagaimana mereka mempresentasikan diri di LinkedIn atau GitHub dapat memberi Anda ide tentang cara menyusun profil Anda sendiri.
 
 Salah satu manfaat terbesar dari memiliki kehadiran *online* yang terawat adalah bahwa ia dapat bekerja untuk Anda bahkan ketika Anda tidak sedang aktif di depan layar. Dengan perawatan yang tepat, profil profesional Anda dapat menarik perhatian rekruter atau koneksi berharga kapan saja. Pikirkan seperti ini: **memiliki kehadiran *online* yang kuat berarti Anda sedang melakukan *networking* (membangun jejaring) bahkan saat Anda tidur.**
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Uncover%20Your%20Transferable%20Skills%20with%20AI/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Manage%20Your%20Job%20Applications%20with%20AI/README.md)

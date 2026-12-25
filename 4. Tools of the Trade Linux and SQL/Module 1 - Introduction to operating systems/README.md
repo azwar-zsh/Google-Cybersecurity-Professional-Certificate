@@ -183,3 +183,7 @@ Selain itu, jika Anda mencurigai seorang penyerang telah mengompromikan sistem A
 * **Unified Extensible Firmware Interface (UEFI)**: *Microchip* yang berisi instruksi pemuatan untuk komputer, yang dirancang untuk menggantikan peran BIOS pada sistem yang lebih modern.
 * **User interface**: Program atau antarmuka yang memungkinkan pengguna untuk mengontrol fungsi-fungsi dari sistem operasi.
 * **Virtual machine (VM)**: Versi virtual dari sebuah komputer fisik yang dijalankan menggunakan perangkat lunak.
+
+---
+
+[⬅️ Sebelumnya: Course 3 - Module 4](../../3.%20Connect%20and%20Protect%20Networks%20and%20Network%20Security/Module%204%20-%20Security%20hardening/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 2 ➡️](../Module%202%20-%20The%20Linux%20operating%20system/README.md)

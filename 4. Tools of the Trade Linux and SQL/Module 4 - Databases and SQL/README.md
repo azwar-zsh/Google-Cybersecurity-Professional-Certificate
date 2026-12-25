@@ -569,3 +569,7 @@ Hasil dari query FULL OUTER JOIN mencakup semua catatan dari kedua tabel. Mirip 
 * **SQL (Structured Query Language)**: Bahasa pemrograman yang digunakan untuk membuat, berinteraksi dengan, dan meminta informasi dari sebuah *database*.
 * **Syntax**: Aturan-aturan yang menentukan struktur yang benar dalam sebuah bahasa pemrograman atau komputasi.
 * **Wildcard**: Karakter khusus (seperti `%` atau `_`) yang dapat digunakan sebagai pengganti karakter lain yang tidak ditentukan saat mencari pola data.
+
+---
+
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Linux%20commands%20in%20the%20Bash%20shell/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Course 5 - Module 1 ➡️](../../5.%20Assets%2C%20Threats%2C%20and%20Vulnerabilities/Module%201%20-%20Introduction%20to%20asset%20security/README.md)

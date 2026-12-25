@@ -145,3 +145,7 @@ Berikut adalah beberapa tips untuk membantu Anda menentukan kapan harus melakuka
 * **Incident escalation (Eskalasi insiden)**: Proses mengidentifikasi potensi insiden keamanan, melakukan *triaging* (menilai urgensi), dan menyerahkannya kepada anggota tim yang lebih berpengalaman untuk penanganan lebih lanjut.
 * **Malware infection (Infeksi malware)**: Jenis insiden yang terjadi ketika perangkat lunak berbahaya (*malicious software*) yang dirancang untuk mengganggu sistem berhasil menyusup ke komputer atau jaringan organisasi.
 * **Unauthorized access (Akses tidak sah)**: Jenis insiden yang terjadi ketika seseorang mendapatkan akses digital atau fisik ke sistem atau aplikasi tanpa izin. Contoh metode yang sering digunakan adalah serangan *brute force*.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Protect%20data%20and%20communicate%20incidents/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Communicate%20effectively%20to%20influence%20stakeholders/README.md)

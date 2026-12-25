@@ -229,3 +229,7 @@ Bash juga merupakan *shell* yang paling populer dalam profesi *cybersecurity*. A
 * **String data**: Data yang terdiri dari urutan karakter yang berurutan (seperti teks atau kata).
 * **Ubuntu**: Distribusi *open-source* yang *user-friendly* (mudah digunakan) dan banyak dipakai baik di industri keamanan maupun industri lainnya.
 * **User**: Orang yang berinteraksi dengan dan mengoperasikan komputer.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Introduction%20to%20operating%20systems/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Linux%20commands%20in%20the%20Bash%20shell/README.md)

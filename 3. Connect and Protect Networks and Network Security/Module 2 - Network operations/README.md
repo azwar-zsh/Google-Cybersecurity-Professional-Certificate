@@ -333,3 +333,7 @@ Server proxy memungkinkan kami untuk memfilter dan kemudian menskalakan filter t
 * **Uncontrolled zone**: Bagian dari jaringan yang berada di luar kendali organisasi.
 * **Virtual private network (VPN)**: Layanan keamanan jaringan yang mengubah alamat IP publik Anda dan menyamarkan lokasi virtual Anda sehingga data Anda tetap privat saat menggunakan jaringan publik seperti internet.
 * **Wi-Fi Protected Access (WPA)**: Protokol keamanan nirkabel untuk perangkat agar dapat terhubung ke internet.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Network%20architecture/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Secure%20against%20network%20intrusions/README.md)

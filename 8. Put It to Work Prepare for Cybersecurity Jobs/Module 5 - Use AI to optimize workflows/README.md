@@ -249,3 +249,7 @@ Setiap wawancara teknis akan berbeda, tergantung pada perusahaan dan pewawancara
 * **STAR method**: Kerangka kerja bercerita (*storytelling*) yang membantu Anda mengomunikasikan pengalaman dan keterampilan secara jelas, ringkas, dan menarik agar pewawancara memahami bagaimana Anda berhasil menangani situasi tertentu. STAR adalah singkatan dari **Situation** (Situasi), **Task** (Tugas), **Action** (Tindakan), dan **Result** (Hasil). Metode ini akan dibahas lebih lanjut di kursus terakhir program sertifikat.
 * **Task (dalam prompting)**: Instruksi atau tujuan spesifik yang Anda berikan kepada model AI, sering kali mencakup detail tentang *persona* (keahlian yang diinginkan) dan *format* output yang diharapkan (misalnya daftar berpoin, tabel, atau kalimat pendek).
 * **TCREI framework**: Kerangka kerja praktis untuk menulis *prompt* yang efektif bagi alat *generative AI*, yang merupakan singkatan dari **Task** (Tugas), **Context** (Konteks), **References** (Referensi), **Evaluate** (Evaluasi), dan **Iterate** (Iterasi). Kerangka kerja ini membantu Anda mendapatkan hasil yang maksimal dari alat Gen AI.
+
+---
+
+[⬅️ Sebelumnya: Module 4](../Module%204%20-%20Engage%20with%20the%20cybersecurity%20community/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Bonus - Module 1 ➡️](../../%28Bonus%29%20Accelerate%20Your%20Job%20Search%20with%20AI/Module%201%20-%20Uncover%20Your%20Transferable%20Skills%20with%20AI/README.md)

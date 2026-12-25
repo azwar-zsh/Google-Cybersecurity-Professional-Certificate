@@ -69,4 +69,6 @@ Karena ada banyak asosiasi di luar sana, Anda perlu melakukan sedikit riset untu
 
 * **OWASP Top 10**: Dokumen kesadaran standar yang diakui secara global yang mencantumkan 10 risiko keamanan paling kritis untuk aplikasi web. Daftar ini dikelola oleh *Open Web Application Security Project* (OWASP) dan diperbarui secara berkala untuk mencerminkan evolusi serta tren ancaman terbaru di industri keamanan siber.
 
+---
 
+[⬅️ Sebelumnya: Module 3](../Module%203%20-%20Communicate%20effectively%20to%20influence%20stakeholders/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 5 ➡️](../Module%205%20-%20Use%20AI%20to%20optimize%20workflows/README.md)

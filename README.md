@@ -27,7 +27,9 @@ Berdasarkan kurikulum program, fokus utama pengembangan keahlian meliputi:
 - [6. Sound the Alarm Detection and Response](6.%20Sound%20the%20Alarm%20Detection%20and%20Response/)
 - [7. Automate Cybersecurity Tasks with Python](7.%20Automate%20Cybersecurity%20Tasks%20with%20Python/)
 - [8. Put It to Work Prepare for Cybersecurity Jobs](8.%20Put%20It%20to%20Work%20Prepare%20for%20Cybersecurity%20Jobs/)
-- [9. Accelerate Your Job Search with AI](9.%20Accelerate%20Your%20Job%20Search%20with%20AI/)
+- [(Bonus) Accelerate Your Job Search with AI](%28Bonus%29%20Accelerate%20Your%20Job%20Search%20with%20AI/)
+
+[Mulai Membaca: Course 1 - Module 1 ➡️](1.%20Foundations%20of%20Cybersecurity/Module%201%20-%20World%20of%20cybersecurity/README.md)
 
 ---
 

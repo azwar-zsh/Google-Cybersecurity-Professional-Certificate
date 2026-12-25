@@ -192,3 +192,7 @@ Selain *framework* dan kontrol, ada pedoman dasar yang membantu meminimalkan anc
 *   **Security frameworks (Kerangka kerja keamanan):** Pedoman atau panduan yang digunakan untuk membangun rencana guna membantu meminimalkan risiko dan ancaman terhadap data maupun privasi.
 *   **Security posture (Postur keamanan):** Kemampuan dan status keseluruhan suatu organisasi dalam mengelola pertahanan aset dan data pentingnya, serta seberapa baik mereka bereaksi terhadap perubahan ancaman.
 *   **Threat (Ancaman):** Keadaan, situasi, atau peristiwa apa pun yang dapat berdampak negatif pada aset organisasi.
+
+---
+
+[⬅️ Sebelumnya: Module 1](../Module%201%20-%20Security%20Domain/README.md) | [🏠 Daftar Course](../../README.md) | [Lanjut: Module 3 ➡️](../Module%203%20-%20Introductin%20to%20Cybersecurity%20Tools/README.md)
